@@ -1,0 +1,6 @@
+{
+  "name": "Seismic Greece — ITSAK ShakeMap Exposure & Building Simulator",
+  "description": "Interactive geospatial seismic exposure explorer for Greece using ITSAK-EPPO ShakeMap archives, H3 hexagonal aggregation, Greek EAK hazard zones, and a Eurocode 8 / EMS-98 building behavior simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
